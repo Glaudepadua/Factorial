@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Numerics;
 
-public class Factorial
+public class Program
 {
     public static long GetFactorial(int n)
     {
